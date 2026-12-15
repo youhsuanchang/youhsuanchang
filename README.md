@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi! I'm Abi 🌷
+# Hi! I'm Abi 🌺
 
 **Data Science & AI Practitioner** based in Paris 🇫🇷  
 Bridging **Machine Learning, NLP & Responsible AI** for **Healthcare & Mental Health**
