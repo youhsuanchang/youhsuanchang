@@ -12,7 +12,7 @@ Bridging **Machine Learning, NLP & Responsible AI** for **Healthcare & Mental He
 
 ---
 
-### 🧑‍💻 About Me
+### 👩🏻‍💻 About Me
 
 - 🎓 **Background:** Completed the **Data Science & AI Bootcamp @ Le Wagon Paris**
 - 🧠 **Core Focus:** Algorithmic Fairness, Explainable AI (XAI), Clinical NLP, and Leakage-Free End-to-End ML Pipelines.
